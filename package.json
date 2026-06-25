@@ -1,0 +1,12 @@
+{
+  "name": "pinchincha",
+  "version": "1.0.0",
+  "description": "Aplicacion en la nube para inversiones",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
